@@ -50,6 +50,24 @@ Access ->	AS608 fingerprint module, 4x4 keypad (via PCF8574), RFID RC522 + tags
 
 🚀 Getting Started
 
+2. Set up Firebase
+
+Create a Firebase project and enable Realtime Database, Authentication and Cloud Messaging
+Download google-services.json and place it in app/
+Copy the database URL and API key into the firmware config file
+
+3. Flash the ESP32 boards
+
+Open firmware/node1-entrance and firmware/node2-interior in Arduino IDE or PlatformIO
+Install the required libraries: Adafruit Fingerprint, MFRC522, DHT sensor library, ESP32Servo, Keypad_I2C, Firebase ESP Client
+Set your Wi-Fi name and password, then upload to each board
+
+4. Run the Android app
+
+Open app/ in Android Studio
+Sync Gradle, connect a phone and press Run
+Sign in, register your fingerprint and vehicle tags, and you are live
+
 Action	->5V relay modules, 12V solenoid lock, MG996R servo (gate), mini water pump, DC gear motor + L298N (clothes line), 12V DC fan + MOSFET (PWM), buzzer + LEDs
 
 Feedback -> SSD1306 OLED display
