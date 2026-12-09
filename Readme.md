@@ -38,3 +38,14 @@ You say	NestPulse does
 "ෆෑන් එක නවත්තන්න"	Fan OFF
 
 🔒 Safety by design: voice commands never unlock the door or open the gate. Nobody can walk into your house just by shouting at your phone.
+
+flowchart LR
+    S1[Entrance sensors<br/>Fingerprint, Keypad, RFID,<br/>Ultrasonic, LDR] --> N1[ESP32 Node 1<br/>Entrance]
+    S2[Interior sensors<br/>PIR, DHT22, Flame,<br/>MQ-2, Rain] --> N2[ESP32 Node 2<br/>Interior]
+    N1 <-->|Wi-Fi| F[(Firebase<br/>Realtime Database)]
+    N2 <-->|Wi-Fi| F
+    F <-->|Internet| A[Android App<br/>Jetpack Compose]
+    A --> V[Voice commands]
+    A --> P[Push notifications]
+    N1 --> O1[Door lock, Gate,<br/>Outdoor light]
+    N2 --> O2[Lights, Fan, Pump,<br/>Clothes line, Alarm]
