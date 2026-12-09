@@ -73,3 +73,17 @@ Action	->5V relay modules, 12V solenoid lock, MG996R servo (gate), mini water pu
 Feedback -> SSD1306 OLED display
 
 Power -> 12V 5A adapter + LM2596 buck converter
+
+🔔 Notifications
+Event	Message
+🔥 Fire detected	Fire detected in the kitchen. Sprinkler activated.
+
+🌧 Rain detected	Rain detected. Clothes line retracted.
+
+🔓 Door opened	Main door opened using fingerprint.
+
+⚠️ 3 failed attempts	Multiple failed attempts. Door locked for 60 seconds.
+
+🚗 Gate opened	Gate opened for a registered vehicle.
+
+🚫 Unknown tag	Unregistered vehicle tag rejected at the gate.
