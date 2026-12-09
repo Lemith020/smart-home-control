@@ -48,6 +48,8 @@ Sensing ->	PIR HC-SR501, DHT22, YL-83 rain sensor, IR flame sensor, MQ-2 smoke/g
 
 Access ->	AS608 fingerprint module, 4x4 keypad (via PCF8574), RFID RC522 + tags
 
+🚀 Getting Started
+
 Action	->5V relay modules, 12V solenoid lock, MG996R servo (gate), mini water pump, DC gear motor + L298N (clothes line), 12V DC fan + MOSFET (PWM), buzzer + LEDs
 
 Feedback -> SSD1306 OLED display
