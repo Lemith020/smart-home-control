@@ -40,3 +40,11 @@ You say	NestPulse does
 🔒 Safety by design: voice commands never unlock the door or open the gate. Nobody can walk into your house just by shouting at your phone.
 
 
+🔧 Hardware
+Area	Components
+Brains	2 × ESP32 DevKit V1
+Sensing	PIR HC-SR501, DHT22, YL-83 rain sensor, IR flame sensor, MQ-2 smoke/gas sensor, LDR, HC-SR04 ultrasonic
+Access	AS608 fingerprint module, 4x4 keypad (via PCF8574), RFID RC522 + tags
+Action	5V relay modules, 12V solenoid lock, MG996R servo (gate), mini water pump, DC gear motor + L298N (clothes line), 12V DC fan + MOSFET (PWM), buzzer + LEDs
+Feedback	SSD1306 OLED display
+Power	12V 5A adapter + LM2596 buck converter
