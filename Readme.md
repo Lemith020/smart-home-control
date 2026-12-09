@@ -8,3 +8,11 @@ SENG 22253 · Embedded Systems Development · University of Kelaniya
 Most homes still depend on people to do small but important jobs: switching off lights, pulling the laundry in when it rains, opening the gate, noticing smoke. NestPulse gives the house a pulse. Sensors watch, ESP32 brains decide in milliseconds, and your phone (or your voice) stays in control.
 
 Lights that know when you are in the room. A clothes line that runs from the rain. A door that only opens for you. A sprinkler that fights a fire before you even know about it.
+
+	Feature	What it does
+💡	Auto Room Lighting	Detects a person entering a room and turns the light on. Turns it off when the room is empty.
+🌧	Rain-Smart Clothes Line	Rain detected? The line retracts under cover by itself and comes back out when it is dry.
+🌡	Adaptive Fan	Fan speed follows the room temperature (Off / Low / Medium / High), only when someone is in the room.
+🔥	Fire Guardian	Flame + smoke confirmation triggers a loud alarm and an automatic water spray, with a push alert to your phone.
+🔐	Dual-Auth Main Door	Opens only with a registered fingerprint or the correct PIN. Three wrong tries lock it out.
+🚗	Smart Gate	Opens for a registered family vehicle, closes after it passes, and logs who came home. Unknown tags are rejected.
