@@ -32,7 +32,7 @@ Lights that know when you are in the room. A clothes line that runs from the rai
 You say	NestPulse does
 "Turn on the light"	Room light ON
 "Fan off"	Fan OFF
-"Bring the clothes line in"	Clothes line retracts
+
 
 
 
