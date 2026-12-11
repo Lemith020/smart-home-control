@@ -33,7 +33,7 @@ You say	NestPulse does
 "Turn on the light"	Room light ON
 "Fan off"	Fan OFF
 "Bring the clothes line in"	Clothes line retracts
-"ලයිට් එක දාන්න"	Room light ON
+
 
 
 🔒 Safety by design: voice commands never unlock the door or open the gate. Nobody can walk into your house just by shouting at your phone.
