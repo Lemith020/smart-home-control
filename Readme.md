@@ -29,8 +29,7 @@ Lights that know when you are in the room. A clothes line that runs from the rai
 🔔	Instant Notifications	Fire, rain, door, gate and security alerts straight to your phone.
 
 🎙 Talk to your home
-You say	NestPulse does
-"Turn on the light"	Room light ON
+
 
 
 
