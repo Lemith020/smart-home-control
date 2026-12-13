@@ -88,6 +88,4 @@ Event	Message
 
 🛡 Safety Notes
 
-The prototype runs on low voltage (5V and 12V) only. Mains wiring in a real home must be done by a qualified electrician.
-The door lock is designed to be openable from inside during a power failure.
-Voice control is limited to non-critical devices on purpose.
+
