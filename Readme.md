@@ -48,11 +48,7 @@ Access ->	AS608 fingerprint module, 4x4 keypad (via PCF8574), RFID RC522 + tags
 
 🚀 Getting Started
 
-2. Set up Firebase
 
-Create a Firebase project and enable Realtime Database, Authentication and Cloud Messaging
-Download google-services.json and place it in app/
-Copy the database URL and API key into the firmware config file
 
 
 
