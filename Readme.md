@@ -35,7 +35,7 @@ Lights that know when you are in the room. A clothes line that runs from the rai
 
 
 
-🔒 Safety by design: voice commands never unlock the door or open the gate. Nobody can walk into your house just by shouting at your phone.
+
 
 
 
