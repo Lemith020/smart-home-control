@@ -54,11 +54,7 @@ Create a Firebase project and enable Realtime Database, Authentication and Cloud
 Download google-services.json and place it in app/
 Copy the database URL and API key into the firmware config file
 
-3. Flash the ESP32 boards
 
-Open firmware/node1-entrance and firmware/node2-interior in Arduino IDE or PlatformIO
-Install the required libraries: Adafruit Fingerprint, MFRC522, DHT sensor library, ESP32Servo, Keypad_I2C, Firebase ESP Client
-Set your Wi-Fi name and password, then upload to each board
 
 
 
