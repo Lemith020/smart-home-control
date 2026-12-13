@@ -60,17 +60,7 @@ Open firmware/node1-entrance and firmware/node2-interior in Arduino IDE or Platf
 Install the required libraries: Adafruit Fingerprint, MFRC522, DHT sensor library, ESP32Servo, Keypad_I2C, Firebase ESP Client
 Set your Wi-Fi name and password, then upload to each board
 
-4. Run the Android app
 
-Open app/ in Android Studio
-Sync Gradle, connect a phone and press Run
-Sign in, register your fingerprint and vehicle tags, and you are live
-
-Action	->5V relay modules, 12V solenoid lock, MG996R servo (gate), mini water pump, DC gear motor + L298N (clothes line), 12V DC fan + MOSFET (PWM), buzzer + LEDs
-
-Feedback -> SSD1306 OLED display
-
-Power -> 12V 5A adapter + LM2596 buck converter
 
 
 
