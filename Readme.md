@@ -38,15 +38,7 @@ Lights that know when you are in the room. A clothes line that runs from the rai
 🔒 Safety by design: voice commands never unlock the door or open the gate. Nobody can walk into your house just by shouting at your phone.
 
 
-🔧 Hardware
-Area	Components
-Brains ->	2 × ESP32 DevKit V1
 
-Sensing ->	PIR HC-SR501, DHT22, YL-83 rain sensor, IR flame sensor, MQ-2 smoke/gas sensor, LDR, HC-SR04 ultrasonic
-
-Access ->	AS608 fingerprint module, 4x4 keypad (via PCF8574), RFID RC522 + tags
-
-🚀 Getting Started
 
 
 
