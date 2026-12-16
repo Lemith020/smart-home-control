@@ -24,8 +24,7 @@
 
 🎙 Talk to your home
 
-
-
+You say	NestPulse does
 
 
 
