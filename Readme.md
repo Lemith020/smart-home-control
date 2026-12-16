@@ -40,6 +40,17 @@ Mobile app	Kotlin, Jetpack Compose, Android Speech Recognition
 Cloud	Firebase Realtime Database, Authentication, Cloud Messaging
 Design and simulation	Wokwi / Tinkercad, Fritzing, draw.io
 
+🚀 Getting Started
+1️⃣ Clone the repository
+
+git clone https://github.com/Lemith020/nestpulse.git
+cd nestpulse
+2️⃣ Set up Firebase
+
+Create a Firebase project and enable Realtime Database, Authentication and Cloud Messaging
+Download google-services.json and place it in app/
+Copy the database URL and API key into the firmware config file
+
 
 
 
