@@ -31,6 +31,15 @@ You say	NestPulse does
 "Bring the clothes line in"	Clothes line retracts
 
 
+🔧 Hardware
+🧩 Click to see the full parts list
+🧰 Tech Stack
+Layer	Technology
+Firmware	C/C++ (Arduino framework / PlatformIO)
+Mobile app	Kotlin, Jetpack Compose, Android Speech Recognition
+Cloud	Firebase Realtime Database, Authentication, Cloud Messaging
+Design and simulation	Wokwi / Tinkercad, Fritzing, draw.io
+
 
 
 
