@@ -26,6 +26,10 @@
 
 You say	NestPulse does
 
+"Turn on the light"	Room light ON
+"Fan off"	Fan OFF
+"Bring the clothes line in"	Clothes line retracts
+
 
 
 
