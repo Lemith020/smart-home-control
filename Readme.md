@@ -22,6 +22,8 @@
 📱	Mobile Dashboard	Live status, manual switches, Auto/Manual mode per device, event history.
 🔔	Instant Notifications	Fire, rain, door, gate and security alerts straight to your phone.
 
+🎙 Talk to your home
+
 
 
 
