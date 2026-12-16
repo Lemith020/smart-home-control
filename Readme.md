@@ -8,7 +8,12 @@
 🌙	Dusk-to-Dawn Lighting	Outdoor lights come on automatically when it gets dark.
 
 
+🛡 Safety and security
 
+	Feature	What it does
+🔥	Fire Guardian	Flame and smoke confirmation triggers a loud alarm and an automatic water spray, with a push alert to your phone.
+🔐	Dual-Auth Main Door	Opens only with a registered fingerprint or the correct PIN. Three wrong tries lock it out.
+🚗	Smart Gate	Opens for a registered family vehicle, closes after it passes, and logs who came home. Unknown tags are rejected.
 
 
 
