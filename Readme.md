@@ -15,6 +15,13 @@
 🔐	Dual-Auth Main Door	Opens only with a registered fingerprint or the correct PIN. Three wrong tries lock it out.
 🚗	Smart Gate	Opens for a registered family vehicle, closes after it passes, and logs who came home. Unknown tags are rejected.
 
+📱 Control and awareness
+
+	Feature	What it does
+🎙	Voice Control	Speak in English or Sinhala to control lights, fan and the clothes line.
+📱	Mobile Dashboard	Live status, manual switches, Auto/Manual mode per device, event history.
+🔔	Instant Notifications	Fire, rain, door, gate and security alerts straight to your phone.
+
 
 
 
